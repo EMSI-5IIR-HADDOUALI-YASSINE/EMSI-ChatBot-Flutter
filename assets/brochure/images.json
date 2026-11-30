@@ -1,0 +1,142 @@
+[
+ {
+  "id": "youssef_ettassi",
+  "name": "Youssef ETTASSI",
+  "caption": "Lauréat Génie Civil et BTP, Promotion 2021 · Ingénieur Travaux, Autoroutes du Maroc",
+  "page": 27,
+  "asset": "assets/brochure/youssef_ettassi.jpg"
+ },
+ {
+  "id": "ibrahim_marrachi",
+  "name": "Ibrahim MARRACHI",
+  "caption": "Lauréat Ingénierie Informatique et Réseaux, Promotion 2017 · Technical Lead Mainframe, BNP Paribas (France)",
+  "page": 27,
+  "asset": "assets/brochure/ibrahim_marrachi.jpg"
+ },
+ {
+  "id": "safae_el_moukhtari",
+  "name": "Safae EL MOUKHTARI",
+  "caption": "Lauréate Génie Civil et BTP, Promotion 2017 · Ingénieur de Projets, JESA",
+  "page": 27,
+  "asset": "assets/brochure/safae_el_moukhtari.jpg"
+ },
+ {
+  "id": "khalil_boubkri",
+  "name": "Khalil BOUBKRI",
+  "caption": "Lauréat Ingénierie Automatisme et Informatique Industrielle, Promotion 2018, double diplômé Université de Bordeaux · Functional and Safety Designer, ALTEN Maroc",
+  "page": 27,
+  "asset": "assets/brochure/khalil_boubkri.jpg"
+ },
+ {
+  "id": "chouaib_hlib",
+  "name": "Chouaib HLIB",
+  "caption": "Lauréat Génie Industriel, Promotion 2021 · Mechanical Unit Manager, SIANA (JV Oncf/Sncf)",
+  "page": 26,
+  "asset": "assets/brochure/chouaib_hlib.jpg"
+ },
+ {
+  "id": "david_gadenga",
+  "name": "David GADENGA",
+  "caption": "Lauréat Ingénierie Automatisme et Informatique Industrielle, Promotion 2019 · Planning Engineer, JESA",
+  "page": 26,
+  "asset": "assets/brochure/david_gadenga.jpg"
+ },
+ {
+  "id": "fatima_zahra_yechhab",
+  "name": "Fatima Zahra YECHHAB",
+  "caption": "Lauréate Ingénierie Informatique et Réseaux, Promotion 2024, double diplômée Université Côte d'Azur · Software Engineer, Capgemini",
+  "page": 26,
+  "asset": "assets/brochure/fatima_zahra_yechhab.jpg"
+ },
+ {
+  "id": "loubna_chalkhane",
+  "name": "Loubna CHALKHANE",
+  "caption": "Lauréate Génie Industriel, Promotion 2024 · Ingénieur R&D Industrie 4.0 et transformation digitale, Vinci Energies",
+  "page": 26,
+  "asset": "assets/brochure/loubna_chalkhane.jpg"
+ },
+ {
+  "id": "karim_amguir",
+  "name": "Karim AMGUIR",
+  "caption": "Lauréat Ingénierie Informatique et Réseaux, Promotion 2011 · CEO & Founder, Zaim Digital",
+  "page": 26,
+  "asset": "assets/brochure/karim_amguir.jpg"
+ },
+ {
+  "id": "houda_benseddik",
+  "name": "Houda BENSEDDIK",
+  "caption": "DRH, Société Générale African Business Services",
+  "page": 29,
+  "asset": "assets/brochure/houda_benseddik.jpg"
+ },
+ {
+  "id": "fayssal_rharzouz",
+  "name": "Fayssal RHARZOUZ",
+  "caption": "Chef de Projet MOE, Capgemini",
+  "page": 29,
+  "asset": "assets/brochure/fayssal_rharzouz.jpg"
+ },
+ {
+  "id": "rkia_jabri",
+  "name": "Rkia JABRI",
+  "caption": "Responsable Recrutement, AKKA Maroc",
+  "page": 29,
+  "asset": "assets/brochure/rkia_jabri.jpg"
+ },
+ {
+  "id": "alami_lachkar",
+  "name": "Alami LACHKAR",
+  "caption": "DRH, Eaux Minérales d'Oulmès",
+  "page": 29,
+  "asset": "assets/brochure/alami_lachkar.jpg"
+ },
+ {
+  "id": "melanie_benali",
+  "name": "Mélanie BENALI",
+  "caption": "DRH, Deloitte Nearshore",
+  "page": 29,
+  "asset": "assets/brochure/melanie_benali.jpg"
+ },
+ {
+  "id": "houda_el_hasnae_bakri",
+  "name": "Houda El Hasnae BAKRI",
+  "caption": "Mobility & Career Lead, Human Resources, DXC Technology",
+  "page": 29,
+  "asset": "assets/brochure/houda_el_hasnae_bakri.jpg"
+ },
+ {
+  "id": "mohammed_el_rhabi",
+  "name": "Mohammed EL RHABI",
+  "caption": "Directeur Général de l'EMSI",
+  "page": 5,
+  "asset": "assets/brochure/mohammed_el_rhabi.jpg"
+ },
+ {
+  "id": "mohamed_tabaa",
+  "name": "Mohamed TABAA",
+  "caption": "HDR-Dr, Directeur R&D EMSI Casablanca, Directeur du LPRI",
+  "page": 31,
+  "asset": "assets/brochure/mohamed_tabaa.jpg"
+ },
+ {
+  "id": "abdelati_reha",
+  "name": "Abdelati REHA",
+  "caption": "Dr, Directeur R&D EMSI Marrakech, Directeur du LAMIGEP",
+  "page": 33,
+  "asset": "assets/brochure/abdelati_reha.jpg"
+ },
+ {
+  "id": "dominique_sauter",
+  "name": "Dominique SAUTER",
+  "caption": "Pr, Directeur Collégium Sciences, Université de Lorraine",
+  "page": 34,
+  "asset": "assets/brochure/dominique_sauter.jpg"
+ },
+ {
+  "id": "michel_buffa",
+  "name": "Michel BUFFA",
+  "caption": "Pr, Directeur du Master MIAGE, Université Côte d'Azur",
+  "page": 35,
+  "asset": "assets/brochure/michel_buffa.jpg"
+ }
+]
